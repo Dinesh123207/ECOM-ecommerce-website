@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/readme-hero.svg" width="100%" alt="ECOM-ecommerce-website — Project Banner" />
+</p>
+
 # Multi-Vendor E-Commerce Site & Recommendation System
 
 ## Detailed Summary
